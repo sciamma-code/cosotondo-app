@@ -2,10 +2,10 @@
   "catalog_version": 1,
   "updated": "2026-12-24",
   "store": {
-    "version": "2.1",
-    "size": 767504,
-    "sha256": "f1847a4a872cb324379ef171e083f7b3b1f1f096a24846ebf22c97382815088b",
-    "url": "https://sciamma-code.github.io/cosotondo-app/bin/store-2.1.bin"
+    "version": "2.2",
+    "size": 768048,
+    "sha256": "826dab016b3228f67a9d6f540c052d167fe89e8456732aa1c988ae35a3b8ca82",
+    "url": "https://sciamma-code.github.io/cosotondo-app/bin/store-2.2.bin"
   },
   "carts": [
     {
