@@ -1,0 +1,42 @@
+{
+  "catalog_version": 1,
+  "updated": "2026-12-24",
+  "carts": [
+    {
+      "id": "sumo",
+      "name": "Sumo",
+      "desc": "Combatti sul ring di sumo: spingi, schiva e carica il colpo finale. Sali di grado nei tornei, crea il tuo lottatore e sfida un amico con due cositondi vicini.",
+      "category": "giochi",
+      "players": "1-2",
+      "version": "1.4",
+      "size": 1786496,
+      "sha256": "ca118f9640d94fd870e735a03fc0337183a6925616487e7a2118e007d31a39f4",
+      "url": "https://sciamma-code.github.io/cosotondo-app/bin/sumo-1.4.bin",
+      "color": "#ff8c32"
+    },
+    {
+      "id": "sottomarino",
+      "name": "Caccia negli abissi",
+      "desc": "Guida un sottomarino al buio, usando il sonar per trovare il nemico senza farti sentire. Missioni da soli o sfida in due con due cositondi vicini.",
+      "category": "giochi",
+      "players": "1-2",
+      "version": "1.3",
+      "size": 871984,
+      "sha256": "d6bfd164404a7a77ec54a4a95c741a1896ff7bf7f29d29dd9c66657921b7cd96",
+      "url": "https://sciamma-code.github.io/cosotondo-app/bin/caccia-negli-abissi-1.3.bin",
+      "color": "#ffc83c"
+    },
+    {
+      "id": "officina",
+      "name": "Sistema infetto",
+      "desc": "Un virus ha spento il computer: riaccendilo settore per settore con sfide veloci, scopri come funziona e crea i tuoi programmi. In Arcade si gioca anche in due.",
+      "category": "programmare",
+      "players": "1-2",
+      "version": "2.1",
+      "size": 1538560,
+      "sha256": "a3611e1ef1db375e26c2e577d68797a3658e9ce756699cfdc608b7b49d9948b7",
+      "url": "https://sciamma-code.github.io/cosotondo-app/bin/sistema-infetto-2.1.bin",
+      "color": "#a03cff"
+    }
+  ]
+}
